@@ -1,5 +1,5 @@
-# SCOUT
-
+# SCOUT-RECON
+<img width="956" height="617" alt="Screenshot 2026-12-07 122049" src="https://github.com/user-attachments/assets/e8aafdc2-3957-4a51-ace3-f884f9d17b93" />
 Wildcard recon harness for bug bounty work. Wraps subfinder and httpx,
 tracks changes across the last 3 runs, filters live hosts by HTTP status
 code, exports plain .txt lists, and can feed those lists to other tools.
